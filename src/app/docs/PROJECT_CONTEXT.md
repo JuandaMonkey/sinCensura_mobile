@@ -8,22 +8,17 @@ El producto debe sentirse como una baraja física provocadora, no como un formul
 
 ## 2. Estado actual
 
-La primera versión es un prototipo web estático y local construido con:
+La base técnica del repositorio es una aplicación web con Angular standalone, Ionic, TypeScript y Capacitor. Actualmente incluye el arranque de Angular/Ionic y una ruta raíz, pero todavía no implementa las pantallas ni la mecánica del juego descritas en este documento. La guía funcional representa la visión objetivo del producto, no funcionalidades disponibles hoy.
 
-- HTML para estructura y contenido.
-- CSS para diseño visual, animaciones y adaptación a móviles.
-- JavaScript vanilla para la lógica de turnos, baraja, preguntas, intensidad y penalizaciones.
-- Datos de preguntas definidos temporalmente en un arreglo JavaScript.
+El proyecto se ejecuta localmente con `npm ci` y `npm start`; la aplicación web queda disponible en `http://localhost:4200`. Ionic carga su paleta oscura del sistema. Los tokens visuales de SIN CENSURA están definidos como referencia en [UI_GUIDE.md](./UI_GUIDE.md), pero aún no se han implementado en `src/theme/variables.scss`.
 
-No existe actualmente:
+Todavía no existe:
 - Backend.
 - Base de datos.
 - Registro de usuarios.
 - Sincronización entre dispositivos.
 - Multijugador en línea.
-- Sistema real de cuentas, pagos o contenido descargable.
-
-La versión actual debe poder ejecutarse localmente abriendo `index.html` o usando Live Server. Los archivos `index.html`, `style.css` y `script.js` deben permanecer enlazados correctamente.
+- Mecánica de juego funcional, banco de preguntas ni sistema de cuentas, pagos o contenido descargable.
 
 ## 3. Público y clasificación
 
@@ -32,7 +27,7 @@ La versión actual debe poder ejecutarse localmente abriendo `index.html` o usan
 - No se debe presentar como una aplicación dirigida a menores.
 - El contenido puede incluir preguntas íntimas, sexuales, incómodas, de humor negro y dilemas personales.
 
-## 4. Mecánica principal
+## 4. Mecánica objetivo
 
 1. El usuario configura los nombres de los participantes.
 2. Se selecciona una intensidad o se permite mezclar todas.

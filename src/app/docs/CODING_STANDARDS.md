@@ -213,15 +213,21 @@ src/
 
 SIN CENSURA utiliza una identidad visual inspirada en interfaces premium de Apple, combinada con una estética editorial y provocadora.
 
-Paleta principal:
+Utilizar los tokens de diseño definidos en [UI_GUIDE.md](./UI_GUIDE.md); esta paleta es la referencia única compartida con [VISUAL_STYLE.md](./VISUAL_STYLE.md). Los tokens aún deben implementarse en `src/theme/variables.scss`.
 
 | Color | Código | Uso |
 |---|---|---|
-| Negro | `#101010` | Fondo principal |
-| Rojo | `#F51F28` | Acciones y elementos destacados |
-| Rosa | `#EF438E` | Acentos visuales |
-| Marfil | `#F1EEE8` | Cartas y superficies claras |
-| Gris | `#98989D` | Información secundaria |
+| `--bg` | `#0E0E10` | Fondo de pantalla |
+| `--surface` | `#1C1C1E` | Campos, grupos y superficies |
+| `--surface-2` | `#2C2C2E` | Elementos elevados |
+| `--label` | `#F5F5F7` | Texto principal |
+| `--label-secondary` | `#A1A1A6` | Texto secundario |
+| `--label-tertiary` | `#6E6E73` | Notas y placeholders |
+| `--accent` | `#FF453A` | Acciones principales y énfasis |
+| `--accent-pressed` | `#E5392F` | Estado presionado |
+| `--card-cream` | `#F5F1E8` | Cartas de «Confiesa» |
+| `--card-red` | `#FF453A` | Cartas de «¿Qué prefieres?» |
+| `--card-pink` | `#FF5FA2` | Cartas de «Morbo» |
 
 Reglas:
 - Mantener consistencia visual.

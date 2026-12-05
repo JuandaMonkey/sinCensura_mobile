@@ -39,4 +39,4 @@ npx playwright install chromium
 
 Consulta la [guía de documentación](src/app/docs/README.md) para el orden de lectura, el contexto del proyecto y las guías de estructura, programación, UI/UX, identidad visual y seguridad.
 
-> Nota: algunos documentos conservan información de una versión anterior o valores visuales distintos. La guía de documentación indica estas discrepancias.
+> Nota: la [guía de documentación](src/app/docs/README.md) distingue el estado implementado de la visión futura y mantiene una paleta de diseño unificada. Los tokens visuales aún no están aplicados al tema de la aplicación.

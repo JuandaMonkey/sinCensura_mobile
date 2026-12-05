@@ -10,18 +10,23 @@ La interfaz debe transmitir personalidad, misterio y diversión sin sacrificar l
 
 ## 2. Paleta de colores
 
-La identidad visual utilizará principalmente los siguientes colores:
+La paleta de referencia es la misma que se detalla en [UI_GUIDE.md](./UI_GUIDE.md). Los valores de fondo, superficies y texto mantienen el modo oscuro; el rojo `--accent` identifica las acciones y los énfasis, y los colores de carta distinguen categorías junto con sus etiquetas.
 
 | Color | Código | Uso |
 |---|---|---|
-| Negro profundo | `#0B0B0D` | Fondo principal |
-| Negro secundario | `#171719` | Tarjetas y superficies |
-| Rojo intenso | `#E50932` | Acciones principales y acentos |
-| Rosa oscuro | `#A83250` | Detalles y elementos secundarios |
-| Marfil | `#F2EDE6` | Texto principal y cartas |
-| Gris neutro | `#85858B` | Texto secundario |
+| `--bg` | `#0E0E10` | Fondo de pantalla |
+| `--surface` | `#1C1C1E` | Campos, grupos y superficies |
+| `--surface-2` | `#2C2C2E` | Elementos elevados |
+| `--label` | `#F5F5F7` | Texto principal |
+| `--label-secondary` | `#A1A1A6` | Texto secundario |
+| `--label-tertiary` | `#6E6E73` | Notas y placeholders |
+| `--accent` | `#FF453A` | Acciones principales y énfasis |
+| `--accent-pressed` | `#E5392F` | Estado presionado |
+| `--card-cream` | `#F5F1E8` | Cartas de «Confiesa» |
+| `--card-red` | `#FF453A` | Cartas de «¿Qué prefieres?» |
+| `--card-pink` | `#FF5FA2` | Cartas de «Morbo» |
 
-Los colores deben utilizarse de manera consistente, evitando saturar las pantallas con demasiados elementos llamativos.
+Los tokens `--separator` y sus valores de opacidad se especifican en la tabla de [UI_GUIDE.md](./UI_GUIDE.md). Los colores deben utilizarse de manera consistente, evitando saturar las pantallas con demasiados elementos llamativos.
 
 ## 3. Tipografía
 

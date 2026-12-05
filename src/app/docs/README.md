@@ -82,5 +82,6 @@ La documentación plantea objetivos futuros como una API, una base de datos y si
 
 ## Notas de vigencia de la documentación
 
-- [PROJECT_CONTEXT.md](./PROJECT_CONTEXT.md) conserva una descripción de una versión estática basada en HTML, CSS y JavaScript. Esa descripción no coincide con la estructura técnica actual del repositorio; úsala como referencia de visión y mecánica del producto, no como guía de ejecución.
-- [UI_GUIDE.md](./UI_GUIDE.md), [VISUAL_STYLE.md](./VISUAL_STYLE.md) y [CODING_STANDARDS.md](./CODING_STANDARDS.md) proponen valores de color distintos. Antes de cambiar los tokens visuales, acuerda cuál debe ser la paleta vigente y actualiza los documentos relacionados.
+- [PROJECT_CONTEXT.md](./PROJECT_CONTEXT.md) diferencia ahora la visión del producto del estado técnico actual: el repositorio contiene el esqueleto Angular/Ionic, pero todavía no implementa la mecánica del juego.
+- [UI_GUIDE.md](./UI_GUIDE.md) define la paleta de referencia, compartida por [VISUAL_STYLE.md](./VISUAL_STYLE.md) y [CODING_STANDARDS.md](./CODING_STANDARDS.md). Los tokens están documentados, pero aún no implementados en `src/theme/variables.scss`.
+- [FOLDER_STRUCTURE.md](./FOLDER_STRUCTURE.md) separa las carpetas existentes de la estructura propuesta para futuras funcionalidades.

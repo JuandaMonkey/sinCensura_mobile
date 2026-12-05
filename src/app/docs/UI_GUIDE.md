@@ -18,6 +18,8 @@ La experiencia principal se diseña primero para teléfonos y luego se adapta a 
  
 ### 2.1 Color (modo oscuro por defecto)
  
+Esta es la paleta de referencia única del producto y debe mantenerse sincronizada con [VISUAL_STYLE.md](./VISUAL_STYLE.md) y [CODING_STANDARDS.md](./CODING_STANDARDS.md). Por ahora es una especificación de diseño; los tokens todavía no están implementados en `src/theme/variables.scss`.
+
 | Token | Valor | Uso |
 |---|---|---|
 | `--bg` | `#0E0E10` | Fondo de pantalla |
