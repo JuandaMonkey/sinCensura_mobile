@@ -39,17 +39,34 @@
 
       <div class="field">
         <div class="field__heading">
-          <label for="players">Jugadores</label>
-          <span>Separa los nombres con comas</span>
+          <span class="field__label" id="players-label">Jugadores</span>
+          <span>Agrega un jugador a la vez</span>
         </div>
-        <ion-input
-          id="players"
-          name="players"
-          [(ngModel)]="playersInput"
-          placeholder="Alex, Dani, Fer, Sam"
-          autocomplete="off"
-          aria-label="Jugadores"
-        ></ion-input>
+        <div class="players-list" role="group" aria-labelledby="players-label">
+          @for (player of playerInputs; track $index) {
+          <div class="player-row">
+            <ion-input
+              [name]="'player-' + $index"
+              [(ngModel)]="playerInputs[$index]"
+              [placeholder]="'Nombre del jugador'"
+              autocomplete="off"
+              [attr.aria-label]="'Jugador ' + ($index + 1)"
+            ></ion-input>
+            <button
+              class="remove-player"
+              type="button"
+              [attr.aria-label]="'Quitar jugador ' + ($index + 1)"
+              (click)="removePlayer($index)"
+            >
+              <span aria-hidden="true">×</span>
+            </button>
+          </div>
+          }
+          <button class="add-player" type="button" aria-label="Agregar jugador" (click)="addPlayer()">
+            <span class="add-player__symbol" aria-hidden="true">+</span>
+            <!-- <span>Agregar jugador</span> -->
+          </button>
+        </div>
       </div>
 
       <div class="field">
@@ -63,9 +80,11 @@
           cancelText="Cancelar"
         >
           <ion-select-option value="all">Todas las intensidades</ion-select-option>
-          <ion-select-option value="soft">Suave</ion-select-option>
-          <ion-select-option value="spicy">Picante</ion-select-option>
-          <ion-select-option value="extreme">Extrema</ion-select-option>
+          <ion-select-option value="soft">Rompehielo</ion-select-option>
+          <ion-select-option value="spicy">Incómodo</ion-select-option>
+          <ion-select-option value="extreme">Atrevido</ion-select-option>
+          <ion-select-option value="extreme">Sin vergüenza</ion-select-option>
+          <ion-select-option value="extreme">Caos</ion-select-option>
         </ion-select>
       </div>
 
