@@ -18,7 +18,7 @@ La experiencia principal se diseña primero para teléfonos y luego se adapta a 
  
 ### 2.1 Color (modo oscuro por defecto)
  
-Esta es la paleta de referencia única del producto y debe mantenerse sincronizada con [VISUAL_STYLE.md](./VISUAL_STYLE.md) y [CODING_STANDARDS.md](./CODING_STANDARDS.md). Por ahora es una especificación de diseño; los tokens todavía no están implementados en `src/theme/variables.scss`.
+Esta es la paleta de referencia única del producto y debe mantenerse sincronizada con [VISUAL_STYLE.md](./VISUAL_STYLE.md) y [CODING_STANDARDS.md](./CODING_STANDARDS.md). Los tokens aún no están centralizados en `src/theme/variables.scss`; la pantalla de inicio usa variables CSS locales y adapta el rojo y el rosa a la referencia visual de la baraja.
 
 | Token | Valor | Uso |
 |---|---|---|
@@ -85,7 +85,7 @@ Notas:
 Se mantiene la composición actual, de arriba abajo:
  
 1. **Marca** SIN**CENSURA**® (CENSURA en rojo), alineada a la izquierda, sin línea divisoria debajo.
-2. **Etiqueta de contexto** en rojo, centrada, pequeña: «La bar aja que no deberías jugar».
+2. **Etiqueta de contexto** en rojo, centrada, pequeña: «La baraja que no deberías jugar».
 3. **Titular grande:** «NO TE HAGAS / EL INOCENTE.» (serif, segunda línea en rojo).
 4. **Mensaje de identidad** en `--label-secondary`: «Preguntas incómodas. Confesiones inesperadas. Y cero ganas de quedar bien.»
 5. **Abanico de tres cartas** (crema «Confiesa», roja «¿Y si te ven?», rosa «Morbo»), rotadas, con sombra suave y esquinas de 28 px. Es el elemento visual dominante; centrado y sin cortarse en 320 px.
@@ -97,6 +97,8 @@ Se mantiene la composición actual, de arriba abajo:
 9. **Pie:** «Una noche. Muchos secretos.» y «Hecho para adultos · +18», en `--label-tertiary`, sin línea superior marcada.
  
 Debe incluir en todo caso: marca, mensaje de identidad, nombres de participantes, selector de intensidad y acción principal.
+
+**Estado implementado:** la ruta raíz ya presenta esta pantalla con marca, titular, abanico de cartas, campo de jugadores, selector de intensidad y acción principal. El campo acepta nombres separados por comas y la acción se habilita con al menos dos; al pulsarla confirma la configuración, pero todavía no inicia una partida porque la mesa y sus mecánicas no existen. El diseño se adapta desde 320 px, respeta las áreas seguras y permite el zoom del navegador. Los estilos están aislados en la página y usan tonos cercanos a la captura de referencia.
  
 ### 3.2 Mesa de juego
 Debe incluir:

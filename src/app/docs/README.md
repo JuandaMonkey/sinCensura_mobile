@@ -82,6 +82,6 @@ La documentación plantea objetivos futuros como una API, una base de datos y si
 
 ## Notas de vigencia de la documentación
 
-- [PROJECT_CONTEXT.md](./PROJECT_CONTEXT.md) diferencia ahora la visión del producto del estado técnico actual: el repositorio contiene el esqueleto Angular/Ionic, pero todavía no implementa la mecánica del juego.
-- [UI_GUIDE.md](./UI_GUIDE.md) define la paleta de referencia, compartida por [VISUAL_STYLE.md](./VISUAL_STYLE.md) y [CODING_STANDARDS.md](./CODING_STANDARDS.md). Los tokens están documentados, pero aún no implementados en `src/theme/variables.scss`.
-- [FOLDER_STRUCTURE.md](./FOLDER_STRUCTURE.md) separa las carpetas existentes de la estructura propuesta para futuras funcionalidades.
+- [PROJECT_CONTEXT.md](./PROJECT_CONTEXT.md) diferencia la visión del producto del estado actual: existe una pantalla responsive para configurar el inicio, pero aún no la mecánica del juego.
+- [UI_GUIDE.md](./UI_GUIDE.md) define la paleta de referencia, compartida por [VISUAL_STYLE.md](./VISUAL_STYLE.md) y [CODING_STANDARDS.md](./CODING_STANDARDS.md). Los tokens están documentados, pero aún no centralizados en `src/theme/variables.scss`; la pantalla de inicio usa variables locales.
+- [FOLDER_STRUCTURE.md](./FOLDER_STRUCTURE.md) distingue la estructura existente —incluida `pages/home`— de la propuesta para futuras funcionalidades.
