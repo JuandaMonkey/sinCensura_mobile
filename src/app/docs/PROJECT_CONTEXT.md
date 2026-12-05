@@ -8,9 +8,9 @@ El producto debe sentirse como una baraja física provocadora, no como un formul
 
 ## 2. Estado actual
 
-La base técnica del repositorio es una aplicación web con Angular standalone, Ionic, TypeScript y Capacitor. Actualmente incluye el arranque de Angular/Ionic y una ruta raíz, pero todavía no implementa las pantallas ni la mecánica del juego descritas en este documento. La guía funcional representa la visión objetivo del producto, no funcionalidades disponibles hoy.
+La base técnica del repositorio es una aplicación web con Angular standalone, Ionic, TypeScript y Capacitor. La ruta raíz muestra una pantalla de inicio responsive para configurar jugadores e intensidad, basada en la referencia visual del proyecto. La mecánica de juego —mazo, preguntas, turnos y mesa— todavía no está implementada; la guía funcional representa esa visión objetivo y no funcionalidades disponibles hoy.
 
-El proyecto se ejecuta localmente con `npm ci` y `npm start`; la aplicación web queda disponible en `http://localhost:4200`. Ionic carga su paleta oscura del sistema. Los tokens visuales de SIN CENSURA están definidos como referencia en [UI_GUIDE.md](./UI_GUIDE.md), pero aún no se han implementado en `src/theme/variables.scss`.
+El proyecto se ejecuta localmente con `npm ci` y `npm start`; la aplicación web queda disponible en `http://localhost:4200`. Ionic carga su paleta oscura del sistema. Los tokens visuales de SIN CENSURA están definidos como referencia en [UI_GUIDE.md](./UI_GUIDE.md), pero aún no se han centralizado en `src/theme/variables.scss`; la pantalla de inicio usa variables CSS locales.
 
 Todavía no existe:
 - Backend.
@@ -18,7 +18,8 @@ Todavía no existe:
 - Registro de usuarios.
 - Sincronización entre dispositivos.
 - Multijugador en línea.
-- Mecánica de juego funcional, banco de preguntas ni sistema de cuentas, pagos o contenido descargable.
+- Mecánica de juego funcional (mazo, preguntas, turnos y mesa) ni banco de preguntas. El botón de inicio valida la configuración y muestra confirmación, pero aún no crea una partida.
+- Sistema de cuentas, pagos o contenido descargable.
 
 ## 3. Público y clasificación
 
