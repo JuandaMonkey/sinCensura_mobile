@@ -1,0 +1,10 @@
+.brand { padding: 8px 0; }
+.brand__wordmark {
+  color: var(--ink);
+  font-size: 1.05rem;
+  font-weight: 900;
+  letter-spacing: -0.07em;
+  text-decoration: none;
+}
+.brand__wordmark span,
+.brand__wordmark sup { color: var(--red); }

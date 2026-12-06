@@ -2,35 +2,17 @@
   --ink: #f5f1e8;
   --muted: #a1a1a6;
   --red: #ff2635;
-  display: block;
-}
-
-ion-content {
-  --background: #101011;
-  color: var(--ink);
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  display: flex;
+  flex: 1;
+  min-width: 0;
 }
 
 .home-shell {
-  box-sizing: border-box;
   display: flex;
   flex-direction: column;
-  width: min(100%, 680px);
-  min-height: 100%;
-  margin: auto;
-  padding: max(24px, env(safe-area-inset-top)) 28px max(20px, env(safe-area-inset-bottom));
+  flex: 1;
+  min-width: 0;
 }
-
-.brand { padding: 8px 0; }
-.brand__wordmark {
-  color: var(--ink);
-  font-size: 1.05rem;
-  font-weight: 900;
-  letter-spacing: -0.07em;
-  text-decoration: none;
-}
-.brand__wordmark span,
-.brand__wordmark sup { color: var(--red); }
 
 .intro { margin-top: clamp(24px, 5vh, 40px); }
 .eyebrow {
@@ -218,12 +200,3 @@ ion-select::part(icon) { margin-inline-start: auto; color: var(--red); opacity: 
   text-align: center;
 }
 .ready-message { min-height: 1em; margin: -8px 0 0; color: #b6e3bc; font-size: 0.8rem; text-align: center; }
-.footer {
-  display: flex;
-  justify-content: space-between;
-  gap: 8px;
-  margin-top: auto;
-  padding-top: 20px;
-  color: #858589;
-  font: 0.62rem "Courier New", monospace;
-}

@@ -3,6 +3,8 @@ import { expect, test } from '@playwright/test';
 test('visits the app root url', async ({ page }) => {
   await page.goto('/');
   await expect(page.getByRole('heading', { name: /no te hagas el inocente/i })).toBeVisible();
+  await expect(page.locator('app-header')).toContainText('SINCENSURA');
+  await expect(page.locator('app-footer')).toContainText('Hecho para adultos · +18');
   await page.setViewportSize({ width: 320, height: 800 });
   const documentWidth = await page.evaluate(() => document.documentElement.scrollWidth);
   expect(documentWidth).toBeLessThanOrEqual(320);

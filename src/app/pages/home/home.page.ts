@@ -1,12 +1,12 @@
 import { Component } from '@angular/core';
 import { FormsModule } from '@angular/forms';
-import { IonContent, IonInput, IonSelect, IonSelectOption } from '@ionic/angular';
+import { IonInput, IonSelect, IonSelectOption } from '@ionic/angular';
 
 @Component({
   selector: 'app-home-page',
   templateUrl: './home.page.html',
   styleUrl: './home.page.scss',
-  imports: [FormsModule, IonContent, IonInput, IonSelect, IonSelectOption],
+  imports: [FormsModule, IonInput, IonSelect, IonSelectOption],
 })
 export class HomePage {
   playerInputs = [''];

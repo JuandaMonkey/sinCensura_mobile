@@ -1,0 +1,14 @@
+:host {
+  display: flex;
+  margin-top: auto;
+  padding-top: 20px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  color: #858589;
+  font: 0.62rem "Courier New", monospace;
+}
