@@ -2,35 +2,17 @@
   --ink: #f5f1e8;
   --muted: #a1a1a6;
   --red: #ff2635;
-  display: block;
-}
-
-ion-content {
-  --background: #101011;
-  color: var(--ink);
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  display: flex;
+  flex: 1;
+  min-width: 0;
 }
 
 .home-shell {
-  box-sizing: border-box;
   display: flex;
   flex-direction: column;
-  width: min(100%, 680px);
-  min-height: 100%;
-  margin: auto;
-  padding: max(24px, env(safe-area-inset-top)) 28px max(20px, env(safe-area-inset-bottom));
+  flex: 1;
+  min-width: 0;
 }
-
-.brand { padding: 8px 0; }
-.brand__wordmark {
-  color: var(--ink);
-  font-size: 1.05rem;
-  font-weight: 900;
-  letter-spacing: -0.07em;
-  text-decoration: none;
-}
-.brand__wordmark span,
-.brand__wordmark sup { color: var(--red); }
 
 .intro { margin-top: clamp(24px, 5vh, 40px); }
 .eyebrow {
@@ -140,7 +122,57 @@ ion-select {
   --placeholder-opacity: 1;
   --color: var(--ink);
 }
-ion-select { width: 100%; --placeholder-color: var(--ink); }
+ion-select {
+  width: 100%;
+  --color: #fff;
+  --placeholder-color: #fff;
+  --icon-color: var(--red);
+  --icon-opacity: 1;
+}
+ion-select::part(container) {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+}
+ion-select::part(text),
+ion-select::part(placeholder) { color: #fff; }
+ion-select::part(icon) { margin-inline-start: auto; color: var(--red); opacity: 1; }
+.players-list {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgb(255 255 255 / 20%);
+  background: #202021;
+}
+.player-row { display: flex; align-items: center; border-bottom: 1px solid rgb(255 255 255 / 14%); }
+.player-row ion-input { min-width: 0; border: 0; --background: transparent; }
+.remove-player {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  flex: 0 0 44px;
+  place-items: center;
+  margin-right: 8px;
+  border: 0;
+  background: transparent;
+  color: var(--red);
+  font-size: 1.5rem;
+  line-height: 1;
+}
+.remove-player { cursor: pointer; }
+.remove-player:focus-visible { outline: 2px solid #ff777e; outline-offset: 2px; }
+.add-player {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  border: 0;
+  background: transparent;
+  color: var(--red);
+  font: 700 0.75rem "Courier New", monospace;
+  text-transform: uppercase;
+}
+.add-player__symbol { font: 1.5rem/1 sans-serif; }
 
 .start-button {
   display: flex;
@@ -168,12 +200,3 @@ ion-select { width: 100%; --placeholder-color: var(--ink); }
   text-align: center;
 }
 .ready-message { min-height: 1em; margin: -8px 0 0; color: #b6e3bc; font-size: 0.8rem; text-align: center; }
-.footer {
-  display: flex;
-  justify-content: space-between;
-  gap: 8px;
-  margin-top: auto;
-  padding-top: 20px;
-  color: #858589;
-  font: 0.62rem "Courier New", monospace;
-}

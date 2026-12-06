@@ -1,85 +1,93 @@
-<ion-content [fullscreen]="true">
-  <main class="home-shell">
-    <header class="brand">
-      <a class="brand__wordmark" href="/" aria-label="Sin Censura, inicio"> SIN<span>CENSURA</span><sup>®</sup> </a>
-    </header>
+<main class="home-shell">
+  <section class="intro" aria-labelledby="home-title">
+    <p class="eyebrow"><span>La baraja que no deberías jugar</span></p>
+    <h1 id="home-title">NO TE HAGAS<br /><span>EL INOCENTE.</span></h1>
+    <p class="intro__description">
+      Preguntas incómodas. Confesiones inesperadas.<br class="desktop-break" />
+      Y cero ganas de quedar bien.
+    </p>
+  </section>
 
-    <section class="intro" aria-labelledby="home-title">
-      <p class="eyebrow"><span>La baraja que no deberías jugar</span></p>
-      <h1 id="home-title">NO TE HAGAS<br /><span>EL INOCENTE.</span></h1>
-      <p class="intro__description">
-        Preguntas incómodas. Confesiones inesperadas.<br class="desktop-break" />
-        Y cero ganas de quedar bien.
-      </p>
-    </section>
+  <div class="card-fan" aria-hidden="true">
+    <article class="playing-card playing-card--cream">
+      <span class="playing-card__label">Confiesa</span>
+      <span class="playing-card__symbol">◉</span>
+      <span class="playing-card__caption">Sin secretos.</span>
+    </article>
+    <article class="playing-card playing-card--red">
+      <span class="playing-card__label">¿Qué prefieres?</span>
+      <span class="playing-card__question">¿Y SI<br />TE VEN?</span>
+      <span class="playing-card__caption">Sin excusas.</span>
+    </article>
+    <article class="playing-card playing-card--pink">
+      <span class="playing-card__label">Morbo</span>
+      <span class="playing-card__symbol playing-card__symbol--star">✳</span>
+      <span class="playing-card__caption">Un poco de pudor.</span>
+    </article>
+  </div>
 
-    <div class="card-fan" aria-hidden="true">
-      <article class="playing-card playing-card--cream">
-        <span class="playing-card__label">Confiesa</span>
-        <span class="playing-card__symbol">◉</span>
-        <span class="playing-card__caption">Sin secretos.</span>
-      </article>
-      <article class="playing-card playing-card--red">
-        <span class="playing-card__label">¿Qué prefieres?</span>
-        <span class="playing-card__question">¿Y SI<br />TE VEN?</span>
-        <span class="playing-card__caption">Sin excusas.</span>
-      </article>
-      <article class="playing-card playing-card--pink">
-        <span class="playing-card__label">Morbo</span>
-        <span class="playing-card__symbol playing-card__symbol--star">✳</span>
-        <span class="playing-card__caption">Un poco de pudor.</span>
-      </article>
+  <form class="setup" (ngSubmit)="startGame()">
+    <div class="setup__heading">
+      <h2>Antes de empezar</h2>
+      <span>01 / 03</span>
     </div>
 
-    <form class="setup" (ngSubmit)="startGame()">
-      <div class="setup__heading">
-        <h2>Antes de empezar</h2>
-        <span>01 / 03</span>
+    <div class="field">
+      <div class="field__heading">
+        <span class="field__label" id="players-label">Jugadores</span>
+        <span>Agrega un jugador a la vez</span>
       </div>
-
-      <div class="field">
-        <div class="field__heading">
-          <label for="players">Jugadores</label>
-          <span>Separa los nombres con comas</span>
+      <div class="players-list" role="group" aria-labelledby="players-label">
+        @for (player of playerInputs; track $index) {
+        <div class="player-row">
+          <ion-input
+            [name]="'player-' + $index"
+            [(ngModel)]="playerInputs[$index]"
+            [placeholder]="'Nombre del jugador'"
+            autocomplete="off"
+            [attr.aria-label]="'Jugador ' + ($index + 1)"
+          ></ion-input>
+          <button
+            class="remove-player"
+            type="button"
+            [attr.aria-label]="'Quitar jugador ' + ($index + 1)"
+            (click)="removePlayer($index)"
+          >
+            <span aria-hidden="true">×</span>
+          </button>
         </div>
-        <ion-input
-          id="players"
-          name="players"
-          [(ngModel)]="playersInput"
-          placeholder="Alex, Dani, Fer, Sam"
-          autocomplete="off"
-          aria-label="Jugadores"
-        ></ion-input>
+        }
+        <button class="add-player" type="button" aria-label="Agregar jugador" (click)="addPlayer()">
+          <span class="add-player__symbol" aria-hidden="true">+</span>
+          <!-- <span>Agregar jugador</span> -->
+        </button>
       </div>
+    </div>
 
-      <div class="field">
-        <label class="field__label" for="intensity">Intensidad</label>
-        <ion-select
-          id="intensity"
-          name="intensity"
-          [(ngModel)]="intensity"
-          interface="action-sheet"
-          aria-label="Selecciona la intensidad"
-          cancelText="Cancelar"
-        >
-          <ion-select-option value="all">Todas las intensidades</ion-select-option>
-          <ion-select-option value="soft">Suave</ion-select-option>
-          <ion-select-option value="spicy">Picante</ion-select-option>
-          <ion-select-option value="extreme">Extrema</ion-select-option>
-        </ion-select>
-      </div>
+    <div class="field">
+      <label class="field__label" for="intensity">Intensidad</label>
+      <ion-select
+        id="intensity"
+        name="intensity"
+        [(ngModel)]="intensity"
+        interface="action-sheet"
+        aria-label="Selecciona la intensidad"
+        cancelText="Cancelar"
+      >
+        <ion-select-option value="all">Todas las intensidades</ion-select-option>
+        <ion-select-option value="soft">Rompehielo</ion-select-option>
+        <ion-select-option value="spicy">Incómodo</ion-select-option>
+        <ion-select-option value="extreme">Atrevido</ion-select-option>
+        <ion-select-option value="extreme">Sin vergüenza</ion-select-option>
+        <ion-select-option value="extreme">Caos</ion-select-option>
+      </ion-select>
+    </div>
 
-      <button class="start-button" type="submit" [disabled]="!canStartGame">
-        <span>Me atrevo</span>
-        <span class="start-button__arrow" aria-hidden="true">⟶</span>
-      </button>
-      <p class="respect-note">Jueguen con respeto. Cualquiera puede pasar sin dar explicaciones.</p>
-      <p class="ready-message" aria-live="polite">{{ readyMessage }}</p>
-    </form>
-
-    <footer class="footer">
-      <span>Una noche. Muchos secretos.</span>
-      <span>Hecho para adultos · +18</span>
-    </footer>
-  </main>
-</ion-content>
+    <button class="start-button" type="submit" [disabled]="!canStartGame">
+      <span>Me atrevo</span>
+      <span class="start-button__arrow" aria-hidden="true">⟶</span>
+    </button>
+    <p class="respect-note">Jueguen con respeto. Cualquiera puede pasar sin dar explicaciones.</p>
+    <p class="ready-message" aria-live="polite">{{ readyMessage }}</p>
+  </form>
+</main>

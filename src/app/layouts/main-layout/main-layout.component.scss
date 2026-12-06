@@ -1,0 +1,22 @@
+:host {
+  --ink: #f5f1e8;
+  --red: #ff2635;
+  display: block;
+  height: 100%;
+}
+
+ion-content {
+  --background: #101011;
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.layout-shell {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  width: min(100%, 680px);
+  min-height: 100%;
+  margin: auto;
+  padding: max(24px, env(safe-area-inset-top)) 28px max(20px, env(safe-area-inset-bottom));
+}
